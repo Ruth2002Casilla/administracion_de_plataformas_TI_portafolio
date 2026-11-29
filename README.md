@@ -1,46 +1,96 @@
-# Portafolio de Administración de Plataformas TI
+# Portafolio | Administración de Plataformas TI
 
-Portafolio técnico enfocado en la administración, configuración, mantenimiento, supervisión y soporte de infraestructuras tecnológicas.
+**Ruth Casilla | Ingeniera en Sistemas Computacionales**
 
-Este espacio reúne laboratorios prácticos, documentación técnica y proyectos desarrollados para fortalecer competencias en administración de servidores, sistemas operativos, redes, virtualización, almacenamiento, respaldos y continuidad operativa.
+Portafolio técnico enfocado en la administración, operación, mantenimiento y soporte de infraestructura tecnológica, tomando como referencia las competencias requeridas para el puesto de Administrador de Plataformas TI.
 
-## Administración de Plataformas TI
+Este repositorio reúne laboratorios prácticos y documentación técnica sobre administración de servidores, virtualización, redes, almacenamiento, respaldos, nube y continuidad operativa.
 
-Colección de proyectos y laboratorios organizados por áreas de infraestructura tecnológica.
+## Laboratorios documentados
 
-| Área | Descripción | Estado |
-|---|---|---|
-| [Linux Server](./administracion-plataformas-ti/linux-server/) | Administración de servidores Linux, usuarios, permisos, servicios, automatización y diagnóstico. | En desarrollo |
-| [Windows Server](./administracion-plataformas-ti/windows-server/) | Administración de Windows Server, Active Directory, DNS, DHCP, servicios y PowerShell. | Planificado |
-| [Redes y conectividad](./administracion-plataformas-ti/redes/) | Configuración, direccionamiento IP, DNS, DHCP, conectividad y diagnóstico de redes. | Planificado |
-| [Virtualización](./administracion-plataformas-ti/virtualizacion/) | Creación, configuración y administración de máquinas virtuales e infraestructura virtualizada. | Planificado |
-| [Alta disponibilidad](./administracion-plataformas-ti/alta-disponibilidad/) | Conceptos y prácticas de redundancia, disponibilidad y continuidad de servicios. | Planificado |
-| [Almacenamiento](./administracion-plataformas-ti/almacenamiento/) | Administración de discos, particiones, sistemas de archivos y almacenamiento. | Planificado |
-| [Backup y recuperación](./administracion-plataformas-ti/backup-recuperacion/) | Estrategias de respaldo, restauración y recuperación ante incidentes. | Planificado |
-| [Cloud Computing](./administracion-plataformas-ti/cloud/) | Fundamentos y prácticas de infraestructura en la nube. | Planificado |
-| [Contenedores y monitoreo](./administracion-plataformas-ti/contenedores-monitoreo/) | Introducción a contenedores, supervisión de recursos y monitoreo de servicios. | Planificado |
+Aquí se publican los laboratorios completados, con sus respectivos procedimientos, configuraciones, pruebas de funcionamiento, diagnóstico de incidentes y evidencias técnicas.
 
-## Metodología de trabajo
+## Áreas y tecnologías de referencia
 
-Cada proyecto incluirá:
+### 1. Sistemas operativos y servidores
+- Linux Server (Ubuntu).
+- Windows Server.
+- Administración de usuarios y grupos.
+- Gestión de permisos y servicios.
+- Automatización de tareas.
+- PowerShell y administración mediante terminal.
+
+### 2. Redes y conectividad
+- TCP/IP.
+- VLAN.
+- Routing y Switching.
+- VPN.
+- Firewalls.
+- Balanceadores de carga.
+- DNS y DHCP.
+
+### 3. Virtualización e infraestructura de cómputo
+- KVM sobre Linux.
+- VMware vSphere.
+- VMware vCenter.
+- Nutanix AHV.
+- Aprovisionamiento y administración de máquinas virtuales.
+- Asignación de recursos y alta disponibilidad.
+
+### 4. Cloud Computing
+- Amazon Web Services (AWS).
+- Microsoft Azure.
+- Infraestructura híbrida.
+- Migración y despliegue de cargas de trabajo.
+- Conectividad segura.
+- Monitoreo, gobernanza y optimización de costos.
+
+### 5. Almacenamiento y gestión de datos
+- Storage Area Network (SAN).
+- Network Attached Storage (NAS).
+- Network File System (NFS).
+- Logical Unit Numbers (LUNs).
+- Zonificación.
+- Replicación de datos.
+- Snapshots.
+- Monitoreo de capacidad y rendimiento.
+
+### 6. Respaldos y recuperación
+- Veeam Backup & Replication.
+- Políticas de respaldo y retención.
+- Restauración y recuperación de información.
+- Pruebas de integridad.
+- Recovery Time Objective (RTO).
+- Recovery Point Objective (RPO).
+
+### 7. Contenedores y monitoreo
+- Plataformas de contenedores.
+- Monitoreo de infraestructura.
+- Supervisión de recursos y servicios.
+- Identificación y diagnóstico de incidentes.
+- Continuidad operativa y disponibilidad.
+
+## Metodología de documentación
+
+Cada laboratorio publicado incluye:
 
 - Objetivo y escenario técnico.
-- Entorno y tecnologías utilizadas.
-- Configuración y procedimientos realizados.
-- Comandos y herramientas empleados.
+- Entorno y herramientas utilizadas.
+- Procedimientos y comandos ejecutados.
+- Configuraciones realizadas.
 - Pruebas de funcionamiento y validación.
-- Incidentes encontrados y resolución.
-- Evidencias y resultados obtenidos.
+- Incidentes, diagnóstico y resolución.
+- Evidencias mediante capturas y resultados.
 
-## Entorno de trabajo
+## Herramientas de documentación y control
 
-- Sistemas operativos: Ubuntu Server y Windows Server.
-- Virtualización: VirtualBox y otras plataformas según el laboratorio.
-- Administración: terminal Linux, PowerShell y herramientas de gestión.
-- Documentación: Markdown y GitHub.
+- Git.
+- GitHub.
+- Markdown.
+- VirtualBox para entornos de laboratorio.
 
-## Propósito
+## Propósito profesional
 
-Desarrollar y documentar competencias técnicas relacionadas con la administración de plataformas TI, mediante escenarios prácticos que permitan demostrar conocimientos de configuración, operación, mantenimiento, diagnóstico y soporte de infraestructura tecnológica.
+Fortalecer y demostrar competencias técnicas en administración de plataformas TI, operación de infraestructura tecnológica, virtualización, redes, almacenamiento, respaldos, servicios cloud y diagnóstico de incidentes.
 
-**Nota:** Los proyectos publicados corresponden a laboratorios educativos y prácticas de simulación. No representan implementaciones en entornos productivos.
+> Los proyectos publicados corresponden a laboratorios educativos y entornos de simulación. No representan implementaciones en producción ni experiencia operativa empresarial.
