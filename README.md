@@ -2,95 +2,43 @@
 
 **Ruth Casilla | Ingeniera en Sistemas Computacionales**
 
-Portafolio técnico enfocado en la administración, operación, mantenimiento y soporte de infraestructura tecnológica, tomando como referencia las competencias requeridas para el puesto de Administrador de Plataformas TI.
+Portafolio técnico de administración, operación y soporte de infraestructura TI. Cada laboratorio incluye procedimiento, configuración, pruebas y evidencias, para que puedas verificar lo que sé hacer, no solo leerlo.
 
-Este repositorio reúne laboratorios prácticos y documentación técnica sobre administración de servidores, virtualización, redes, almacenamiento, respaldos, nube y continuidad operativa.
+> Los proyectos son laboratorios educativos en entornos de simulación. No representan implementaciones en producción ni experiencia operativa empresarial.
 
-## Laboratorios documentados
+## Empieza aquí (3 minutos)
 
-Aquí se publican los laboratorios completados, con sus respectivos procedimientos, configuraciones, pruebas de funcionamiento, diagnóstico de incidentes y evidencias técnicas.
+Si tienes poco tiempo, estos son los laboratorios más representativos:
 
-## Áreas y tecnologías de referencia
+| Laboratorio | Qué demuestra | Evidencia |
+|---|---|---|
+| [Lab 01: Linux Server (Ubuntu)](./01-linux-server/) | Usuarios, permisos, servicios | [Capturas](./01-linux-server/evidencias/) |
+| [Lab 02: Diagnóstico de incidente](./02-incidente-logs/) | Análisis de logs y causa raíz | [Informe](./02-incidente-logs/README.md) |
+| [Lab 03: Servidor web + DNS/DHCP](./03-web-dns-dhcp/) | Redes y servicios | [Pruebas](./03-web-dns-dhcp/pruebas/) |
 
-### 1. Sistemas operativos y servidores
-- Linux Server (Ubuntu).
-- Windows Server.
-- Administración de usuarios y grupos.
-- Gestión de permisos y servicios.
-- Automatización de tareas.
-- PowerShell y administración mediante terminal.
+## Laboratorios completados
 
-### 2. Redes y conectividad
-- TCP/IP.
-- VLAN.
-- Routing y Switching.
-- VPN.
-- Firewalls.
-- Balanceadores de carga.
-- DNS y DHCP.
+| # | Laboratorio | Área | Estado |
+|---|---|---|---|
+| 01 | [Linux Server](./01-linux-server/) | Sistemas operativos | Completado |
+| 02 | [Análisis de logs y causa raíz](./02-incidente-logs/) | Diagnóstico | Completado |
+| 03 | [Servidor web, DNS y DHCP](./03-web-dns-dhcp/) | Redes | Completado |
+| 04 | Virtualización con KVM | Virtualización | En progreso |
+| 05 | Respaldos y restauración | Respaldos | Planificado |
 
-### 3. Virtualización e infraestructura de cómputo
-- KVM sobre Linux.
-- VMware vSphere.
-- VMware vCenter.
-- Nutanix AHV.
-- Aprovisionamiento y administración de máquinas virtuales.
-- Asignación de recursos y alta disponibilidad.
+## Áreas de trabajo
 
-### 4. Cloud Computing
-- Amazon Web Services (AWS).
-- Microsoft Azure.
-- Infraestructura híbrida.
-- Migración y despliegue de cargas de trabajo.
-- Conectividad segura.
-- Monitoreo, gobernanza y optimización de costos.
+- **Sistemas operativos y servidores:** Linux (Ubuntu), usuarios, permisos, servicios, terminal → [ver labs](./01-linux-server/)
+- **Redes:** TCP/IP, DNS, DHCP, servidores web → [ver labs](./03-web-dns-dhcp/)
+- **Virtualización:** KVM, VirtualBox → [ver labs](./04-kvm/)
+- **Diagnóstico de incidentes:** logs, causa raíz → [ver labs](./02-incidente-logs/)
 
-### 5. Almacenamiento y gestión de datos
-- Storage Area Network (SAN).
-- Network Attached Storage (NAS).
-- Network File System (NFS).
-- Logical Unit Numbers (LUNs).
-- Zonificación.
-- Replicación de datos.
-- Snapshots.
-- Monitoreo de capacidad y rendimiento.
+**En formación (aún sin laboratorio publicado):** VMware, Nutanix, AWS/Azure, SAN/NAS, Veeam, contenedores.
 
-### 6. Respaldos y recuperación
-- Veeam Backup & Replication.
-- Políticas de respaldo y retención.
-- Restauración y recuperación de información.
-- Pruebas de integridad.
-- Recovery Time Objective (RTO).
-- Recovery Point Objective (RPO).
+## Cómo está documentado cada laboratorio
 
-### 7. Contenedores y monitoreo
-- Plataformas de contenedores.
-- Monitoreo de infraestructura.
-- Supervisión de recursos y servicios.
-- Identificación y diagnóstico de incidentes.
-- Continuidad operativa y disponibilidad.
+Objetivo y escenario, entorno y herramientas, comandos ejecutados, configuración, pruebas de validación, incidentes y resolución, y capturas como evidencia.
 
-## Metodología de documentación
+## Contacto
 
-Cada laboratorio publicado incluye:
-
-- Objetivo y escenario técnico.
-- Entorno y herramientas utilizadas.
-- Procedimientos y comandos ejecutados.
-- Configuraciones realizadas.
-- Pruebas de funcionamiento y validación.
-- Incidentes, diagnóstico y resolución.
-- Evidencias mediante capturas y resultados.
-
-## Herramientas de documentación y control
-
-- Git.
-- GitHub.
-- Markdown.
-- VirtualBox para entornos de laboratorio.
-
-## Propósito profesional
-
-Fortalecer y demostrar competencias técnicas en administración de plataformas TI, operación de infraestructura tecnológica, virtualización, redes, almacenamiento, respaldos, servicios cloud y diagnóstico de incidentes.
-
-> Los proyectos publicados corresponden a laboratorios educativos y entornos de simulación. No representan implementaciones en producción ni experiencia operativa empresarial.
+[LinkedIn](https://www.linkedin.com/in/ruth-betsaida-casilla-garcia-a85098222/) 
